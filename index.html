@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+    <div class="calculator">
+    <h1>FDcalculator</h1>
+    <div class="input-section">   
+      <label for="investment"> Total</label>
+      <input type="range" id="investment" min="1000" max="1000000" step="1000" value="1000000">
+      <span id="investment-value">1000</span>
+
+    </div><br>
+    <div class="input-section">    
+      <label for="interest-rate">Rate of interest</label>
+      <input type="range" id="interest-rate" min="1" max="18" step="0.1" value="6.5">
+      <span id="interest-rate-value">6.5%</span>
+
+    </div><br>
+    <div class="input-section">  
+      <label for="time-period">Time</label>
+      <input type="range" id="time-period" min="1" max="65" step="1" value="6.5">
+      <span id="time-period-value">5</span>
+
+    </div><br>
+
+    <button id="btn" onclick="calculator()">Invest Now</button>
+    <div class="output-section">
+        <p>Invested amount:<span id="invested-amount">---</span></p>
+        <p>Estimated returns:<span id="estimated-return">---</span></p>
+        <p>Total Amount:<span id="total-value">---</span></p>
+        
+    </div>
+
+    <script>src="script.js"</script>
+</body>
+</html>
+
